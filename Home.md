@@ -10,11 +10,9 @@ Your code will explode
 
 ## About my topic
 
-As browsers are becoming the __central platform__ for software, JavaScript applications are becoming more complex. The likelihood that your code breaks in production gets higher with every line of code, and every new member on your team. After all, we're humans and make mistakes. It's absolutely natural.
+As the web is becoming the dominant software platform, JavaScript applications are becoming more complex. The likelihood that your code breaks in production gets higher with every line of code, and every new member on your team. After all, we're humans and make mistakes. It's absolutely natural.
 
-In this talk we travel back in time to the summer of 1962 on a mission to fix the [most expensive software bug in history](https://en.wikipedia.org/wiki/Mariner_1) in a live coding session. On our mission we'll touch on everything from the basics of unit testing to how large companies use testing to deploy code safely, multiple times per day.
-
-From beginners to seasoned professionals, there's value for everybody in this talk and even if you know it all, you'll be entertained :).
+In this talk we travel back in time to the summer of 1962 on a mission to fix the [most expensive software bug in history](https://en.wikipedia.org/wiki/Mariner_1). In a live coding session we attempt to mend the navigation system for the Mariner 1 space vessel, the first unmanned rocket on a fly-by mission to Venus (Bring your Space helmets)! On our mission we'll touch on everything from the basics of unit testing to how large companies use testing to deploy code safely, multiple times per day.
 
 ## Additional info
 
